@@ -1,0 +1,10 @@
+*{
+margin-left: 50px;
+}
+h1,h3{
+    color:rgb(79, 208, 20);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+body{
+    background-color: rgb(152, 213, 230);
+}
